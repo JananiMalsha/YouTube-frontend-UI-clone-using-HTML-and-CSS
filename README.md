@@ -1,1 +1,2 @@
-# YouTube-frontend-UI-clone-using-HTML-and-CSS
+# YouTube-Clone
+Youtube Frontend UI Clone Using HTML CSS
